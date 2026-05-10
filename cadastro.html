@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Cadastro - meu projeto front-end</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Cadastro</h2>
+        <form id="cadastroForm">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="usuarioCadastro">Usuário</label>
+            <input type="text" id="usuarioCadastro" name="usuarioCadastro" required>
+
+            <label for="senhaCadastro">Senha</label>
+            <input type="password" id="senhaCadastro" name="senhaCadastro" required>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+        <div id="registerMessage"></div>
+        <p class="switch-link">Já tem conta? <a href="index.html">Faça login</a></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
